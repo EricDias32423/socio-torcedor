@@ -17,7 +17,7 @@
             --brazil-yellow: #FFDF00;
             --brazil-blue: #002776;
             --brazil-white: #FFFFFF;
-            --brazil-green-dark: #007a2f;
+            --brazil-green-dark: #000000;
             --brazil-blue-dark: #001a5c;
         }
 
@@ -41,7 +41,7 @@
 
         /* Navbar Styles - Padronizada */
         .custom-navbar {
-            background: linear-gradient(135deg, #14532d 0%, #166534 50%, #15803d 100%);
+            background: linear-gradient(135deg, #14532d 0%, #486516 50%, #15803d 100%);
             border-bottom: 3px solid #facc15;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
         }

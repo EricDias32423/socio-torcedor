@@ -78,8 +78,12 @@ public function tabela()
     return view('tabela', compact('noticias'));
 }
 
-
+public function mostra_noticia_filtro(Request $request){
+       $noticias= NoticiaJornal::where('Titulo','LIKE','%'.$request->noticia_selecao.'%')->get()->all();
+     
+        return view('tabela', ['noticias' => $noticias]);
     }
+}   
 
 
 

@@ -45,3 +45,5 @@ Route::post('/muda_formulario',[NoticiaController::class,'muda_formulario'])->na
 Route::post('/deleta_formulario',[NoticiaController::class,'deleta'])->name('apaga_formulario');
     
 Route::get('/tabela', [NoticiaController::class, 'tabela']);
+
+Route::post('/tabela',[NoticiaController::class,'mostra_noticia_filtro'])->name('mostra_notica_filtro');
